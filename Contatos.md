@@ -7,6 +7,6 @@ Youtube: https://www.youtube.com/watch?v=y5oF16eJTWg&<br/>
 Vimeo: https://vimeo.com/219144999<br/>
 Tumblr: https://heloisasornozathings.tumblr.com<br/>
 Flickr: https://www.flickr.com/photos/155269765@N05/34068077884/in/dateposted-public/<br/>
-Instagram: 
-About.me: 
-Twitter: 
+Instagram: <br/>
+About.me: <br/>
+Twitter: <br/>
